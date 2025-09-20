@@ -1,0 +1,47 @@
+/* css/styles.css - single css file for project */
+
+:root {
+    --muted: #6b7280;
+}
+
+/* small helpers for buttons */
+.btn-primary {
+    @apply bg-indigo-600 text-white py-2 px-4 rounded-lg shadow hover:bg-indigo-700 transition;
+}
+
+.btn-ghost {
+    @apply border border-gray-200 text-gray-700 py-2 px-4 rounded-lg hover:bg-gray-50 transition;
+}
+
+.btn-danger {
+    @apply bg-red-50 text-red-700 border border-red-100 py-2 px-3 rounded-lg hover:bg-red-100 transition;
+}
+
+/* Completed task visual */
+.todo-completed {
+    @apply opacity-70 line-through text-gray-500;
+}
+
+/* custom scrollbar (modern browsers) */
+*::-webkit-scrollbar {
+    height: 8px;
+    width: 8px
+}
+
+*::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 8px
+}
+
+/* error helper */
+.hidden {
+    display: none
+}
+
+/* small responsive tweaks */
+@media (max-width:640px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem
+    }
+}
